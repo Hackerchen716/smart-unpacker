@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.env
+.venv
+env/
+venv/
+*.log
+.DS_Store
+Thumbs.db
+
+# 测试样本（不提交真实恶意样本）
+samples/*.exe
+samples/*.elf
+samples/*.dll
+samples/*.sys
+!samples/make_test_pe.py
+!samples/.gitkeep
+
+# 报告输出
+*.json
+output/
+unpacked/

@@ -1,0 +1,7 @@
+pefile>=2024.8.26
+lief>=0.14.0
+capstone>=5.0.0
+unicorn>=2.0.0
+yara-python>=4.3.0
+rich>=13.0.0
+colorama>=0.4.6
